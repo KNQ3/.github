@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" role="img" aria-labelledby="title description">
+  <title id="title">KNQ3 — Engineering Tomorrow. Creating What's Next.</title>
+  <desc id="description">A proposed dark navy technology banner with a luminous geometric path and the KNQ3 brand statement.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101A2D"/>
+      <stop offset="1" stop-color="#080D17"/>
+    </linearGradient>
+    <linearGradient id="path" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#42E8C3" stop-opacity=".16"/>
+      <stop offset=".55" stop-color="#42E8C3"/>
+      <stop offset="1" stop-color="#A7FFF0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#42E8C3" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#42E8C3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#B5C9DD" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="480" fill="url(#background)"/>
+  <rect width="1600" height="480" fill="url(#grid)"/>
+  <ellipse cx="1300" cy="250" rx="430" ry="300" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#path)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M825 410 1035 200h160l155-155" stroke-width="2"/>
+    <path d="M930 480 1170 240h175l145-145" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M1200 480 1385 295h215" stroke-opacity=".32" stroke-width="2"/>
+    <path d="M1010 270h190l84-84" stroke-opacity=".38" stroke-width="1"/>
+  </g>
+  <g fill="#42E8C3">
+    <circle cx="1035" cy="200" r="5"/>
+    <circle cx="1195" cy="200" r="4"/>
+    <circle cx="1350" cy="45" r="5"/>
+    <circle cx="1170" cy="240" r="4"/>
+    <circle cx="1345" cy="240" r="4"/>
+    <circle cx="1490" cy="95" r="5"/>
+  </g>
+  <g fill="#E8F0F7" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <text x="112" y="126" font-size="20" font-weight="650" letter-spacing="7">KNQ3</text>
+    <text x="108" y="235" font-size="58" font-weight="650" letter-spacing="-1">Engineering Tomorrow.</text>
+    <text x="108" y="311" fill="#42E8C3" font-size="58" font-weight="650" letter-spacing="-1">Creating What's Next.</text>
+    <text x="112" y="370" fill="#AAB8C9" font-size="20" letter-spacing=".3">Thoughtful ideas. Carefully engineered products.</text>
+  </g>
+</svg>

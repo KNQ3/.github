@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest an improvement for this repository or its projects.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Please keep the proposal focused and avoid including confidential information."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What need or opportunity would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the outcome you have in mind. Alternatives are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add examples or relevant context, if available.
+    validations:
+      required: false
